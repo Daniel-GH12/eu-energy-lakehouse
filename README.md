@@ -1,5 +1,7 @@
 # EU Energy Lakehouse (REE Market Prices)
 [![CI](https://github.com/Daniel-GH12/eu-energy-lakehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniel-GH12/eu-energy-lakehouse/actions/workflows/ci.yml)
+**Ecosistema Data + AI:** Sobre la capa analítica DuckDB de este proyecto, construí [**eu-energy-copilot**](https://github.com/Daniel-GH12/eu-energy-copilot) — un sistema multiagente de producción en Python (LangGraph con HITL, RAG híbrido en Qdrant con BM25/RRF, Text-to-SQL solo lectura con firewall AST `sqlglot` y servidor MCP oficial) con el mismo rigor de testing, CI/CD y FinOps (`0 €/mes` en local / `< 2 €/mes` en cloud).
+
 ## Problema de negocio y solución
 
 El mercado eléctrico español publica precios con **granularidad mixta** (tarifa regulada **PVPC** horaria frente a mercado mayorista **Spot** cuartohorario cada 15 min) y marca temporal en hora local con cambios de horario (CET/CEST).  
